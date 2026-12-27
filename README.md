@@ -6,6 +6,8 @@ Davis TV turns your IPTV subscription into a proper TV experience on your Window
 
 ### [⬇ Download Davis TV for Windows](https://github.com/davis422/davis-tv/releases/latest)
 
+![The Davis TV guide with a channel playing in the corner](picture-guide.png)
+
 ## What makes it great
 
 - **Watch several channels at once.** Pop any channel out into its own floating window. Put it anywhere, make it any size, and keep it on top while you do something else.
@@ -16,6 +18,22 @@ Davis TV turns your IPTV subscription into a proper TV experience on your Window
 - **Movies and series too.** Pick up where you left off.
 - **Search, favorites and recently watched**, so you're never scrolling through thousands of channels.
 - **Updates itself.** When there's a new version, one click installs it.
+
+## See it in action
+
+**Several channels at once, each in its own window**
+
+![Two channels in floating windows over the guide while a third plays](picture-popouts.png)
+
+**Full screen, with live TV paused and rewound**
+
+![A football game in full screen, 12 seconds behind live](picture-fullscreen.png)
+
+**Movies and series**
+
+![The movie wall](picture-movies.png)
+
+*The channels, shows and movies in these pictures are made up for the demo.*
 
 ## Get started
 
